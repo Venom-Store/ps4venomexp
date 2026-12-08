@@ -1,0 +1,21 @@
+# Header rules for Netlify and Cloudflare Pages only.
+# GitHub Pages ignores this file: it already serves .manifest as text/cache-manifest.
+# Without the right MIME type the PS4 AppCache (offline mode) will not install.
+
+/venom.manifest
+  Content-Type: text/cache-manifest
+
+/g2all/505.manifest
+  Content-Type: text/cache-manifest
+
+/g2all/700.manifest
+  Content-Type: text/cache-manifest
+
+/g2all/900.manifest
+  Content-Type: text/cache-manifest
+
+/g2all/css.manifest
+  Content-Type: text/cache-manifest
+
+/g2all/slopkit.manifest
+  Content-Type: text/cache-manifest

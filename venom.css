@@ -1,0 +1,149 @@
+/* Venom PS Store - landing page (PS4 browser safe: no grid, no custom properties) */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #060b16;
+  color: #e8eef8;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  text-align: right;
+  direction: rtl;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap {
+  width: 92%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 16px 0 36px 0;
+}
+
+.top {
+  text-align: center;
+  padding: 6px 0 10px 0;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 10px auto;
+  max-width: 250px;
+  height: auto;
+}
+
+.tag {
+  font-size: 15px;
+  color: #93a8c8;
+  margin-top: 4px;
+}
+
+.card {
+  background: #0d1730;
+  border: 1px solid #1c2b4a;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 14px 0;
+}
+
+.cardtitle {
+  font-size: 19px;
+  font-weight: bold;
+  color: #ffd24a;
+  border-bottom: 2px solid #1c2b4a;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.fws {
+  font-size: 17px;
+  color: #c9d7ec;
+  margin-bottom: 14px;
+}
+
+.bigbtn {
+  display: block;
+  text-align: center;
+  background: #1f4fd8;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+  padding: 18px 10px;
+  border-radius: 8px;
+  border: 2px solid #4a83ff;
+}
+
+.bigbtn:active {
+  background: #16389e;
+}
+
+.hint {
+  font-size: 14px;
+  color: #8fa5c4;
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+.hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #1c2b4a;
+  margin-bottom: 12px;
+}
+
+.info {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.info td {
+  padding: 8px 4px;
+  border-bottom: 1px solid #17233d;
+  color: #dbe6f5;
+  line-height: 1.6;
+}
+
+.info td.k {
+  width: 74px;
+  color: #93a8c8;
+  vertical-align: top;
+}
+
+.nums {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.foot {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.credits {
+  font-size: 13px;
+  color: #7e93b1;
+  line-height: 1.8;
+}
+
+.credits.small {
+  font-size: 12px;
+  color: #5f7291;
+  margin-top: 6px;
+}
+
+@media (max-width: 560px) {
+  .wrap { width: 94%; }
+  .logo { max-width: 230px; }
+  .tag { font-size: 13px; }
+  .card { padding: 12px; }
+  .cardtitle { font-size: 17px; }
+  .fws { font-size: 15px; }
+  .bigbtn { font-size: 21px; padding: 16px 8px; }
+  .info { font-size: 14px; }
+  .info td.k { width: 60px; }
+  .nums { font-size: 15px; }
+}

@@ -1,0 +1,11 @@
+CACHE MANIFEST
+# v6
+
+CACHE:
+index.html
+venom.css
+brand/logo.png
+brand/shop.jpg
+
+NETWORK:
+*

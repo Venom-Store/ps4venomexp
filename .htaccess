@@ -1,0 +1,21 @@
+# Venom PS Store exploit host - Apache config
+# The .manifest files are the offline cache (AppCache). They MUST be served
+# as text/cache-manifest, otherwise the console will not cache the page.
+
+AddType text/cache-manifest .manifest
+AddType text/cache-manifest .appcache
+
+AddDefaultCharset utf-8
+Options -Indexes
+
+# Do not let the server rewrite or compress the exploit files.
+<IfModule mod_deflate.c>
+  SetEnvIf Request_URI "\.manifest$" no-gzip dont-vary
+</IfModule>
+
+<IfModule mod_headers.c>
+  # The PS4 browser must always see the real file, never a cached copy from a proxy.
+  <FilesMatch "\.(js|bin|manifest|html)$">
+    Header set Cache-Control "no-transform"
+  </FilesMatch>
+</IfModule>

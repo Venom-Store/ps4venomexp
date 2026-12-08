@@ -3,6 +3,32 @@
 <head>
 <title>Venom PS Store - GoldHEN Host</title>
 <link rel="stylesheet" href="../style.css">
+<style>
+/* Venom PS Store poster background - overrides ../style.css for this page only. */
+html {
+    background-color: #060a12;
+    background-image: url('../img.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Poster stays at full brightness - readability comes from the text's own glow. */
+h1 {
+    text-shadow: 0 0 3px #000, 0 0 8px #000, 0 0 16px rgba(0,0,0,0.95), 0 0 26px rgba(0,0,0,0.8), 0 2px 3px #000;
+}
+
+/* Pin the credits line in the dark band above the poster's address strip,
+   so it stays readable at 720p and 1080p alike. */
+h1.thanks {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 19%;
+    margin: 0;
+}
+</style>
 </head>
 <body>
 <script>
@@ -90,6 +116,6 @@ if (!isPS4) {
 <hr>
 <br>
 <h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
-<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc</h1>
+<h1 class="thanks" style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc</h1>
 </body>
 </html>
